@@ -1,0 +1,15 @@
+# Ignore everything by default
+*
+
+# Docker
+!.dockerignore
+!Dockerfile
+
+# Backend
+!backend/__main__.py
+!backend/backend/
+!backend/requirements.txt
+**/__pycache__
+
+# Frontend
+!frontend/build/
